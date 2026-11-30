@@ -6,7 +6,7 @@
   "force": false,
   "manualDownloadUrl": "https://pan.quark.cn/s/24cec4af9522",
   "archiveUrl": "https://github.com/zyadyiiii-coder/yoko-studio-releases/releases/tag/v0.1.49",
-  "notes": "0.1.50 公测V3.4\n· 修复：更新面板的「夸克下载」指向已失效的旧链接，现在改为新地址\n· 新增：问题诊断上报（只报阶段与错误码，不含任何项目内容），可在设置里关闭\n· 新增：资产到视频流程——参考母版、镜头补图、生成单元引用\n· 改进：画布音频节点（本机配音切换、参考录音、生成后写回）\n· 改进：ComfyUI 自定义端口导入与重启保留\n· 改进：Mac 本机语音支持 4 类模型（IndexTTS / Qwen3 0.6B / Qwen3 1.7B / Kokoro）\n· 修复：Kokoro 多音色被上游当逗号解析的问题；旧会话导致对话接口 500 的问题\n· 说明：Mac 版稍后单独发布，本版只提供 Windows 安装包\n",
+  "notes": "0.1.50 公测V3.4\n备用下载（迅雷，夸克打不开就用这个）：https://pan.xunlei.com/s/VP5G978wBuNDkzb4NXAqudxOA1?pwd=9cxe\n· 修复：更新面板的「夸克下载」指向已失效的旧链接，现在改为新地址\n· 新增：问题诊断上报（只报阶段与错误码，不含任何项目内容），可在设置里关闭\n· 新增：资产到视频流程——参考母版、镜头补图、生成单元引用\n· 改进：画布音频节点（本机配音切换、参考录音、生成后写回）\n· 改进：ComfyUI 自定义端口导入与重启保留\n· 改进：Mac 本机语音支持 4 类模型（IndexTTS / Qwen3 0.6B / Qwen3 1.7B / Kokoro）\n· 修复：Kokoro 多音色被上游当逗号解析的问题；旧会话导致对话接口 500 的问题\n· 说明：Mac 版稍后单独发布，本版只提供 Windows 安装包\n",
   "platforms": {
     "windows": {
       "url": "https://pan.quark.cn/s/24cec4af9522",
