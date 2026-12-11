@@ -1,17 +1,17 @@
 {
-  "latest": "0.1.50",
-  "publishedAt": "2026-11-30T17:39:37+08:00",
-  "displayVersion": "公测V3.4",
+  "latest": "0.1.52",
+  "publishedAt": "2026-12-11T21:49:30+08:00",
+  "displayVersion": "公测V3.4.1",
   "deliveryVersion": "V3",
   "force": false,
   "manualDownloadUrl": "https://pan.quark.cn/s/24cec4af9522",
-  "archiveUrl": "https://github.com/zyadyiiii-coder/yoko-studio-releases/releases/tag/v0.1.49",
-  "notes": "0.1.50 公测V3.4\n备用下载（迅雷，夸克打不开就用这个）：https://pan.xunlei.com/s/VP5G978wBuNDkzb4NXAqudxOA1?pwd=9cxe\n· 修复：更新面板的「夸克下载」指向已失效的旧链接，现在改为新地址\n· 新增：问题诊断上报（只报阶段与错误码，不含任何项目内容），可在设置里关闭\n· 新增：资产到视频流程——参考母版、镜头补图、生成单元引用\n· 改进：画布音频节点（本机配音切换、参考录音、生成后写回）\n· 改进：ComfyUI 自定义端口导入与重启保留\n· 改进：Mac 本机语音支持 4 类模型（IndexTTS / Qwen3 0.6B / Qwen3 1.7B / Kokoro）\n· 修复：Kokoro 多音色被上游当逗号解析的问题；旧会话导致对话接口 500 的问题\n· 说明：Mac 版稍后单独发布，本版只提供 Windows 安装包\n",
+  "archiveUrl": "",
+  "notes": "0.1.52 公测V3.4.1\n· 修复：长剧本、长对话聊到一定长度前面的内容被截断。模型没上报窗口时写死了 192000 字符（约 9.6 万汉字），已取消，放宽到 100 万字符（约 50 万汉字）；模型自报窗口的仍按真实窗口算\n· 修复：自建服务商能拉到模型、画布却选不到。原来要求「适配器显式配置 + 模型在非空白名单」才放行，现在改为明确设成 none 才拦，留空视为未设置\n· 修复：即客带参考图生图必失败。它没有 /v1/images/edits（返回 404），已统一走 generations，参考图先上传换成公网 URL 再填 image_url\n· 修复：垫图一律按原分辨率上传，不做压缩（已用 SHA256 验证 2.6MB 图片、32KB 视频上传回源逐字节一致）\n· 修复：余额不足不再报通用错误，改为明确提示「余额不足，本次未生成、未扣费」\n· 修复：上传上限对齐 60MB，50–60MB 的正常素材不再被本地误挡（图片侧同规则）\n· 修复：视频时长按型号给范围（HappyWan 2–45 秒、Seedance 2.0 4–15 秒、2.5 与 MAGI-2 4–30 秒），原来一律 4–30，选超了会被网关拒单",
   "platforms": {
     "windows": {
       "url": "https://pan.quark.cn/s/24cec4af9522",
-      "size": 586158194,
-      "sha256": "0a24cd383682c1307a0dad1b76931fb11ceecbf53654db4ca649c0875554ae87"
+      "size": 586440586,
+      "sha256": "e3dab4f1998e1c0bf0f98d6a0b3e56aeb4b532505ed13a2a69babb7affbcf5a3"
     }
   }
 }
